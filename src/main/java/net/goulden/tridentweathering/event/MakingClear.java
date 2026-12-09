@@ -45,7 +45,8 @@ public class MakingClear {
 
     private static void sendCosmetics(ServerLevel serverLevel, double x, double y, double z) {
 
-        serverLevel.sendParticles(ParticleTypes.BUBBLE_POP,
+        serverLevel.sendParticles(
+                ParticleTypes.BUBBLE_POP,
                 x, y, z,
                 25,
                 0.1, 0.1, 0.1,
@@ -54,7 +55,8 @@ public class MakingClear {
 
         if (serverLevel.getRainLevel(1) == 1) {
 
-            serverLevel.sendParticles(ParticleTypes.BUBBLE_COLUMN_UP,
+            serverLevel.sendParticles(
+                    ParticleTypes.BUBBLE_COLUMN_UP,
                     x, y, z,
                     25,
                     1, 1, 1,
